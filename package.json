@@ -55,6 +55,8 @@
     "coveralls": "3.1.1",
     "cspell": "10.5.2",
     "eslint": "10.15.0",
+    "eslint-plugin-node-security": "6.4.0",
+    "eslint-plugin-postgresql-security": "3.0.10",
     "globals": "17.14.0",
     "jasmine-node": "3.0.0",
     "jsdoc": "4.0.5",
